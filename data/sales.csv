@@ -1,0 +1,6 @@
+customer_name,email,phone,amount,date
+John Smith,john.smith@email.com,555-123-4567,150.00,2024-01-15
+Jane Doe,jane.doe@company.org,555-987-6543,275.50,2024-01-16
+Bob Wilson,bob.wilson@test.net,555-456-7890,89.99,2024-01-17
+Alice Brown,alice.b@example.com,555-321-0987,432.00,2024-01-18
+Charlie Davis,charlie@domain.io,555-654-3210,67.25,2024-01-19
